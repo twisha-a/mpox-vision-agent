@@ -1,1 +1,1 @@
-# mpox-vision-agent-
+# mpox-vision-agent
